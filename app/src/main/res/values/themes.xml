@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      Bare no-action-bar theme. The actual colors come from Compose (DoodleTheme);
+      this only needs to give the ComponentActivity a windowless base.
+    -->
+    <style name="Theme.Doodle" parent="@android:style/Theme.DeviceDefault.Light.NoActionBar" />
+</resources>

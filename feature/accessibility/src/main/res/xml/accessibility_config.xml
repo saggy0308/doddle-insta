@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Configuration for the doodle accessibility service.
+
+  - canPerformGestures: required to replay the doodle via dispatchGesture.
+  - canRequestFilterKeyEvents + flagRequestFilterKeyEvents: required to observe
+    the Volume-Up triple-press trigger in onKeyEvent. The service does NOT
+    consume the events, so normal volume behavior is preserved.
+  - accessibilityFlags kept minimal; no window content is harvested here.
+-->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityEventTypes="typeWindowStateChanged"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:accessibilityFlags="flagDefault|flagRequestFilterKeyEvents"
+    android:canPerformGestures="true"
+    android:canRequestFilterKeyEvents="true"
+    android:description="@string/accessibility_service_description"
+    android:notificationTimeout="100"
+    android:settingsActivity="com.doodle.MainActivity" />

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_service_label">Doodle Assistant</string>
+    <string name="accessibility_service_description">Lets the Doodle Assistant detect the Volume-Up triple-press trigger and draw approved doodles by simulating touch gestures. It does not read your screen content or collect personal data. For personal, sideloaded use only.</string>
+</resources>
